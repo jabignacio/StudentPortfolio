@@ -31,7 +31,6 @@
   window.PortfolioAuth = {
     async me() {
       const response = await request("/auth/me");
-
       if (!response.ok) return null;
 
       const result = await response.json();
@@ -56,12 +55,10 @@
   };
 
   document.addEventListener("DOMContentLoaded", async () => {
-    // Process the one-time login code returned by GitHub.
     const params = new URLSearchParams(window.location.hash.slice(1));
     const loginCode = params.get("login_code");
 
     if (loginCode) {
-      // Remove the code from the address bar immediately.
       history.replaceState(
         null,
         "",
@@ -90,7 +87,6 @@
       }
     }
 
-    // GitHub login button
     const loginButton = document.querySelector("[data-github-login]");
 
     if (loginButton) {
@@ -100,7 +96,6 @@
       });
     }
 
-    // Protect the admin dashboard
     if (document.body.dataset.protectedPage === "admin") {
       const status = document.querySelector("[data-auth-status]");
 
@@ -126,7 +121,6 @@
       }
     }
 
-    // Logout buttons
     document.querySelectorAll("[data-github-logout]").forEach(button => {
       button.addEventListener("click", () => {
         window.PortfolioAuth.logout();
