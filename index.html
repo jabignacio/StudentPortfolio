@@ -1,439 +1,94 @@
 <!DOCTYPE html>
 <html lang="en">
-
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-
     <title>My Portfolio | Student Developer</title>
 
-    <!-- Google Fonts -->
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-
-    <link
-        href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Space+Grotesk:wght@400;500;600;700&display=swap"
-        rel="stylesheet">
-
-    <!-- CSS -->
+    <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Space+Grotesk:wght@400;500;600;700&display=swap" rel="stylesheet">
     <link rel="stylesheet" href="style.css">
 </head>
-
 <body>
-
-    <!-- NAVIGATION -->
     <header class="navbar">
-
-        <a href="#home" class="logo">
-            PORTFOLIO<span>.</span>
-        </a>
-
-        <nav class="nav-links">
+        <a href="#home" class="logo">PORTFOLIO<span>.</span></a>
+        <nav class="nav-links" aria-label="Main navigation">
             <a href="#home">Home</a>
             <a href="#about">About</a>
             <a href="#skills">Skills</a>
             <a href="#projects">Projects</a>
             <a href="#contact">Contact</a>
+            <a href="signin.html">Sign In</a>
         </nav>
-
     </header>
 
-
-    <!-- HOME SECTION -->
-    <section id="home" class="hero">
-
-        <div class="hero-content">
-
-            <h1>
-                Jan Andre B.
-                <span class="highlight">Ignacio</span>
-            </h1>
-
-            <h2>
-                IT Student & Creative Artist
-            </h2>
-
-            <div class="hero-buttons">
-
-                <a href="#projects" class="btn primary-btn">
-                    Explore My Work
-                </a>
-
-                <a href="#about" class="btn secondary-btn">
-                    About Me
-                </a>
-
-            </div>
-
-        </div>
-
-
-        <!-- HERO BACKGROUND AND CHARACTER -->
-        <div class="hero-visual">
-
-            <!-- Background image -->
-            <div class="hero-background"></div>
-
-            <!-- Foreground character -->
-            <img src="assets/images/hero_character.png" alt="Portfolio character artwork" class="hero-character">
-
-            <!-- Dark overlay for text readability -->
-            <div class="hero-overlay"></div>
-
-        </div>
-
-
-    </section>
-
-
-    <!-- ABOUT SECTION -->
-    <section id="about" class="section">
-
-        <div class="section-heading">
-
-            <h2>About <span class="highlight">Me</span></h2>
-        </div>
-
-        <div class="about-content">
-
-            <div class="about-text">
-                <p>
-                    A student of FEU pursuing in BSIT.
-                </p>
-
-                <p>
-                    I miss you Shawaya House, Baba Bazil, and Mama Noura restaurants. College student. Long time driver.
-                    Home cook. Digital Artist. Gamer. Owner of five cats.
-                </p>
-
-                <p>
-                    Anarchist Payday 2 User. Deadlock McGinnis and Silver Main. Team Fortress 2 Soldier and Medic Main.
-                    Rainbow Six Siege Maestro & Zero Main.
-                </p>
-
-            </div>
-            <div class="about-image-box">
-                <img src="assets/images/about-picture.png" alt="About me">
-            </div>
-        </div>
-
-    </section>
-
-
-
-    <!-- SKILLS SECTION -->
-    <section id="skills" class="section">
-
-        <div class="section-heading">
-            <h2>Technical <span class="highlight">Skills</span></h2>
-        </div>
-
-        <div class="skills-grid">
-
-            <!-- ADOBE PHOTOSHOP -->
-            <div class="skill-card">
-                <div class="skill-card-content">
-                    <h3>Adobe Photoshop</h3>
-                    <p>For professional use. While used mainly for *select* subjects, I prefer Inkscape.</p>
-                </div>
-
-                <img src="assets/images/skills/photoshop.png" alt="" class="skill-image">
-            </div>
-
-            <!-- MEDIBANG PAINT -->
-            <div class="skill-card">
-                <div class="skill-card-content">
-                    <h3>Medibang Paint</h3>
-                    <p>My main software in digital art. Well, alternatives like Krita and FireAlpaca.</p>
-                </div>
-
-                <img src="assets/images/skills/medibang.png" alt="" class="skill-image">
-            </div>
-
-            <!-- JAVASCRIPT -->
-            <div class="skill-card">
-                <div class="skill-card-content">
-                    <h3>JavaScript</h3>
-                    <p>Interactive website functionality. Usable almost everywhere.</p>
-                </div>
-
-                <img src="assets/images/skills/javascript.png" alt="" class="skill-image">
-            </div>
-
-            <!-- PYTHON -->
-            <div class="skill-card">
-                <div class="skill-card-content">
-                    <h3>Python</h3>
-                    <p>Currently involved in integrative programming and application development subjects.</p>
-                </div>
-
-                <img src="assets/images/skills/python.png" alt="" class="skill-image">
-            </div>
-
-            <!-- C# -->
-            <div class="skill-card">
-                <div class="skill-card-content">
-                    <h3>C#</h3>
-                    <p>Typical. Used in programming 2 in regards to Window Forms application development.</p>
-                </div>
-
-                <img src="assets/images/skills/csharp.png" alt="" class="skill-image">
-            </div>
-
-            <!-- GIT & GITHUB -->
-            <div class="skill-card">
-                <div class="skill-card-content">
-                    <h3>Git & GitHub</h3>
-                    <p>A requirement for all students in BSIT. Great for version control and collaboration.</p>
-                </div>
-
-                <img src="assets/images/skills/github.png" alt="" class="skill-image">
-            </div>
-
-        </div>
-
-    </section>
-
-
-    </section>
-
-    <!-- PROJECTS SECTION -->
-    <section id="projects" class="section">
-
-        <div class="section-heading">
-            <h2>Featured <span class="highlight">Projects</span></h2>
-        </div>
-
-        <div class="project-showcase">
-
-            <!-- PROJECT SLIDES -->
-            <div class="project-viewport">
-
-                <div class="project-track">
-
-                    <!-- PROJECT 01: RECIPE MANAGER -->
-                    <article class="project-slide">
-
-                        <div class="project-gallery">
-
-                            <div class="project-main-image">
-                                <img src="assets/projects/recipe-manager/image_1_recipe.png"
-                                    alt="Recipe Manager overview">
-                            </div>
-
-                            <div class="project-thumbnails">
-
-                                <button class="project-thumb active" type="button" aria-label="View Recipe Manager">
-                                    <img src="assets/projects/recipe-manager/image_1_recipe.png" alt="">
-                                </button>
-
-                                <button class="project-thumb" type="button" aria-label="View Recipe Manager">
-                                    <img src="assets/projects/recipe-manager/image_2_recipe.png" alt="">
-                                </button>
-
-                                <button class="project-thumb" type="button" aria-label="View Recipe Manager">
-                                    <img src="assets/projects/recipe-manager/image_3_recipe.png" alt="">
-                                </button>
-
-                            </div>
-                        </div>
-
-                        <div class="project-description">
-
-                            <p class="project-category">
-                                APPLICATION DEVELOPMENT
-                            </p>
-
-                            <h3>Recipe Manager</h3>
-
-                            <p>
-                                Done in Visual Studio as part of Programming 2 subject.
-                                Desktop app for organizing, browsing and management of recipes.
-                            </p>
-
-                            <h4>Technologies Used</h4>
-
-                            <div class="project-tags">
-                                <span>C#</span>
-                                <span>Windows Forms</span>
-                                <span>MySQL</span>
-                            </div>
-
-                        </div>
-
-                    </article>
-
-
-                    <!-- PROJECT 02: RPG MAKER -->
-                    <article class="project-slide">
-
-                        <div class="project-gallery">
-
-                            <div class="project-main-image">
-                                <img src="assets/projects/rpg-maker/image_3_rpg.png" alt="RPG Maker gameplay">
-                            </div>
-
-                            <div class="project-thumbnails">
-
-                                <button class="project-thumb active" type="button" aria-label="View game">
-                                    <img src="assets/projects/rpg-maker/image_1_rpg.png" alt="">
-                                </button>
-
-                                <button class="project-thumb" type="button" aria-label="View game">
-                                    <img src="assets/projects/rpg-maker/image_2_rpg.png" alt="">
-                                </button>
-
-                                <button class="project-thumb" type="button" aria-label="View game">
-                                    <img src="assets/projects/rpg-maker/image_3_rpg.png" alt="">
-                                </button>
-
-                            </div>
-                        </div>
-
-                        <div class="project-description">
-
-                            <p class="project-category">
-                                GAME DEVELOPMENT
-                            </p>
-
-                            <h3>RPG Maker MV Project</h3>
-
-                            <p>
-                                Currently in progress. No name yet. A massive personal project of mine. Stuck in the
-                                depths of development "hell".
-                            </p>
-
-                            <h4>Technologies Used</h4>
-
-                            <div class="project-tags">
-                                <span>JavaScript</span>
-                                <span>RPG Maker MV</span>
-                            </div>
-
-                        </div>
-
-                    </article>
-
-
-                    <!-- PROJECT 03: DIGITAL ART -->
-                    <article class="project-slide">
-
-                        <div class="project-gallery">
-
-                            <div class="project-main-image">
-                                <img src="assets/projects/digital-art/image_1_artwork.png" alt="Digital artwork 1">
-                            </div>
-
-                            <div class="project-thumbnails">
-
-                                <button class="project-thumb active" type="button" aria-label="View artwork 1">
-                                    <img src="assets/projects/digital-art/image_1_artwork.png" alt="">
-                                </button>
-
-                                <button class="project-thumb" type="button" aria-label="View artwork 2">
-                                    <img src="assets/projects/digital-art/image_2_artwork.png" alt="">
-                                </button>
-
-                                <button class="project-thumb" type="button" aria-label="View artwork 3">
-                                    <img src="assets/projects/digital-art/image_3_artwork.png" alt="">
-                                </button>
-
-                            </div>
-                        </div>
-
-                        <div class="project-description">
-
-                            <p class="project-category">
-                                DIGITAL ART & DESIGN
-                            </p>
-
-                            <h3>Digital Artwork</h3>
-
-                            <p>
-                                Just something for fun. No for commissions nor art requests.
-                            </p>
-
-                            <h4>Tools Used</h4>
-
-                            <div class="project-tags">
-                                <span>Digital Illustration</span>
-                                <span>Character Design</span>
-                                <span>Medibang Paint Pro</span>
-                            </div>
-
-
-                        </div>
-
-                    </article>
-
+    <main id="portfolio-content" aria-live="polite">
+        <section id="home" class="hero">
+            <div class="hero-content">
+                <h1 id="hero-name">Loading portfolio...</h1>
+                <h2 id="hero-title"></h2>
+                <div class="hero-buttons">
+                    <a href="#projects" class="btn primary-btn">Explore My Work</a>
+                    <a href="#about" class="btn secondary-btn">About Me</a>
                 </div>
             </div>
-
-
-            <!-- PROJECT NAVIGATION -->
-            <div class="project-navigation">
-
-                <button class="project-arrow" id="project-prev" type="button" aria-label="Previous project">
-                    &#10094;
-                </button>
-
-                <div class="project-indicators">
-
-                    <button class="project-dot active" type="button" aria-label="Project 1"></button>
-
-                    <button class="project-dot" type="button" aria-label="Project 2"></button>
-
-                    <button class="project-dot" type="button" aria-label="Project 3"></button>
-
-                </div>
-
-                <button class="project-arrow" id="project-next" type="button" aria-label="Next project">
-                    &#10095;
-                </button>
-
+            <div class="hero-visual">
+                <div class="hero-background"></div>
+                <img id="hero-character" src="assets/images/hero_character.png" alt="Portfolio character artwork" class="hero-character">
+                <div class="hero-overlay"></div>
             </div>
+        </section>
 
-        </div>
+        <section id="about" class="section">
+            <div class="section-heading">
+                <h2 id="about-heading">About <span class="highlight">Me</span></h2>
+            </div>
+            <div class="about-content">
+                <div class="about-text" id="about-paragraphs"></div>
+                <div class="about-image-box">
+                    <img id="about-image" src="assets/images/about-picture.png" alt="About me">
+                </div>
+            </div>
+        </section>
 
-    </section>
+        <section id="skills" class="section">
+            <div class="section-heading">
+                <h2 id="skills-heading">Technical <span class="highlight">Skills</span></h2>
+            </div>
+            <div class="skills-grid" id="skills-grid"></div>
+        </section>
 
+        <section id="projects" class="section">
+            <div class="section-heading">
+                <h2 id="projects-heading">Featured <span class="highlight">Projects</span></h2>
+            </div>
+            <div class="project-showcase">
+                <div class="project-viewport">
+                    <div class="project-track" id="project-track"></div>
+                </div>
+                <div class="project-navigation" id="project-navigation">
+                    <button class="project-arrow" id="project-prev" type="button" aria-label="Previous project">&#10094;</button>
+                    <div class="project-indicators" id="project-indicators"></div>
+                    <button class="project-arrow" id="project-next" type="button" aria-label="Next project">&#10095;</button>
+                </div>
+            </div>
+        </section>
 
+        <section id="contact" class="section contact-section">
+            <div class="section-heading">
+                <h2 id="contact-heading">My <span class="highlight">Contact</span></h2>
+                <p id="contact-description"></p>
+                <a id="contact-link" href="https://github.com/jabignacio" target="_blank" rel="noopener noreferrer" class="btn primary-btn">Visit My GitHub</a>
+            </div>
+        </section>
+    </main>
 
-    <!-- CONTACT SECTION -->
-    <section id="contact" class="section contact-section">
-
-        <div class="section-heading">
-
-            <h2>My <span class="highlight">Contact</span></h2>
-
-            <p>
-                Currently github link is available ATM.
-            </p>
-
-            <a href="https://github.com/jabignacio" target="_blank" rel="noopener noreferrer" class="btn primary-btn">
-                Visit My GitHub
-            </a>
-
-        </div>
-
-    </section>
-
-
-    <!-- FOOTER -->
     <footer>
-
-        <p>
-            © 2026 Jan Andre B. Ignacio. All rights reserved.
-        </p>
-
-        <p>Designed and developed by Jan Andre B. Ignacio with help of ChatGPT.</p>
-
+        <p id="footer-copyright"></p>
+        <p id="footer-credit"></p>
     </footer>
 
-
-    <!-- JAVASCRIPT -->
     <script src="script.js"></script>
-
 </body>
-
 </html>

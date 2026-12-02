@@ -1,0 +1,109 @@
+{
+  "profile": {
+    "nameFirst": "Jan Andre B.",
+    "nameLast": "Ignacio",
+    "title": "IT Student & Creative Artist",
+    "heroCharacterImage": "assets/images/hero_character.png",
+    "aboutHeading": "About Me",
+    "aboutParagraphs": [
+      "A student of FEU pursuing in BSIT.",
+      "I miss you Shawaya House, Baba Bazil, and Mama Noura restaurants. College student. Long time driver. Home cook. Digital Artist. Gamer. Owner of five cats.",
+      "Anarchist Payday 2 User. Deadlock McGinnis and Silver Main. Team Fortress 2 Soldier and Medic Main. Rainbow Six Siege Maestro & Zero Main."
+    ],
+    "aboutImage": "assets/images/about-picture.png"
+  },
+  "sectionHeadings": {
+    "skills": "Technical Skills",
+    "projects": "Featured Projects",
+    "contact": "My Contact"
+  },
+  "skills": [
+    {
+      "id": "photoshop",
+      "name": "Adobe Photoshop",
+      "description": "For professional use. While used mainly for *select* subjects, I prefer Inkscape.",
+      "image": "assets/images/skills/photoshop.png"
+    },
+    {
+      "id": "medibang-paint",
+      "name": "Medibang Paint",
+      "description": "My main software in digital art. Well, alternatives like Krita and FireAlpaca.",
+      "image": "assets/images/skills/medibang.png"
+    },
+    {
+      "id": "javascript",
+      "name": "JavaScript",
+      "description": "Interactive website functionality. Usable almost everywhere.",
+      "image": "assets/images/skills/javascript.png"
+    },
+    {
+      "id": "python",
+      "name": "Python",
+      "description": "Currently involved in integrative programming and application development subjects.",
+      "image": "assets/images/skills/python.png"
+    },
+    {
+      "id": "csharp",
+      "name": "C#",
+      "description": "Typical. Used in programming 2 in regards to Window Forms application development.",
+      "image": "assets/images/skills/csharp.png"
+    },
+    {
+      "id": "git-github",
+      "name": "Git & GitHub",
+      "description": "A requirement for all students in BSIT. Great for version control and collaboration.",
+      "image": "assets/images/skills/github.png"
+    }
+  ],
+  "projects": [
+    {
+      "id": "recipe-manager",
+      "category": "APPLICATION DEVELOPMENT",
+      "title": "Recipe Manager",
+      "description": "Done in Visual Studio as part of Programming 2 subject. Desktop app for organizing, browsing and management of recipes.",
+      "technologyHeading": "Technologies Used",
+      "technologies": ["C#", "Windows Forms", "MySQL"],
+      "images": [
+        "assets/projects/recipe-manager/image_1_recipe.png",
+        "assets/projects/recipe-manager/image_2_recipe.png",
+        "assets/projects/recipe-manager/image_3_recipe.png"
+      ]
+    },
+    {
+      "id": "rpg-maker-mv",
+      "category": "GAME DEVELOPMENT",
+      "title": "RPG Maker MV Project",
+      "description": "Currently in progress. No name yet. A massive personal project of mine. Stuck in the depths of development \"hell\".",
+      "technologyHeading": "Technologies Used",
+      "technologies": ["JavaScript", "RPG Maker MV"],
+      "images": [
+        "assets/projects/rpg-maker/image_1_rpg.png",
+        "assets/projects/rpg-maker/image_2_rpg.png",
+        "assets/projects/rpg-maker/image_3_rpg.png"
+      ],
+      "initialImage": "assets/projects/rpg-maker/image_3_rpg.png"
+    },
+    {
+      "id": "digital-art",
+      "category": "DIGITAL ART & DESIGN",
+      "title": "Digital Artwork",
+      "description": "Just something for fun. No for commissions nor art requests.",
+      "technologyHeading": "Tools Used",
+      "technologies": ["Digital Illustration", "Character Design", "Medibang Paint Pro"],
+      "images": [
+        "assets/projects/digital-art/image_1_artwork.png",
+        "assets/projects/digital-art/image_2_artwork.png",
+        "assets/projects/digital-art/image_3_artwork.png"
+      ]
+    }
+  ],
+  "contact": {
+    "description": "Currently github link is available ATM.",
+    "linkText": "Visit My GitHub",
+    "url": "https://github.com/jabignacio"
+  },
+  "footer": {
+    "copyright": "© 2026 Jan Andre B. Ignacio. All rights reserved.",
+    "credit": "Designed and developed by Jan Andre B. Ignacio with help of ChatGPT."
+  }
+}

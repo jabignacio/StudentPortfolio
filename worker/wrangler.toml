@@ -1,0 +1,14 @@
+name = "student-portfolio-admin"
+main = "src/index.js"
+compatibility_date = "2026-12-02"
+
+# Create a KV namespace and replace the placeholder ID below before deploying.
+[[kv_namespaces]]
+binding = "SESSIONS"
+id = "REPLACE_WITH_KV_NAMESPACE_ID"
+
+[vars]
+SITE_ORIGIN = "https://jabignacio.github.io"
+ADMIN_GITHUB_LOGIN = "jabignacio"
+
+# Add GITHUB_CLIENT_ID and GITHUB_CLIENT_SECRET as Worker secrets.

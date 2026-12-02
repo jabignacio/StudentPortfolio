@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Portfolio Admin | Dashboard</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Space+Grotesk:wght@500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="admin.css">
+</head>
+<body data-protected-page="admin">
+  <div class="app-shell">
+    <aside class="sidebar">
+      <a class="brand" href="index.html">PORTFOLIO<span>.</span><small>ADMIN STUDIO</small></a>
+      <div class="side-label">WORKSPACE</div>
+      <nav class="side-nav" aria-label="Dashboard sections">
+        <button class="nav-item active" data-view="overview"><span>◫</span> Overview</button>
+        <button class="nav-item" data-view="profile"><span>◉</span> Profile & About</button>
+        <button class="nav-item" data-view="skills"><span>✳</span> Skills</button>
+        <button class="nav-item" data-view="projects"><span>▧</span> Projects</button>
+        <button class="nav-item" data-view="appearance"><span>◐</span> Appearance</button>
+      </nav>
+      <div class="sidebar-bottom"><div class="status-dot"></div><div><strong data-auth-status>Checking sign-in…</strong><small>GitHub authenticated workspace</small></div><button class="btn btn-quiet" data-github-logout type="button">Sign out</button></div>
+    </aside>
+
+    <main class="main-area">
+      <header class="topbar"><div><div class="eyebrow">PORTFOLIO MANAGEMENT</div><h1 id="page-title">Overview</h1></div><div class="top-actions"><a class="text-link" href="index.html" target="_blank">View portfolio ↗</a><button class="btn btn-quiet" id="export-btn">Export JSON ↓</button></div></header>
+      <div class="notice"><span class="notice-icon">i</span><div><strong>Dashboard prototype</strong><p>Your edits are kept in this browser session. Export the JSON to save a copy. GitHub sign-in and direct publishing will be connected in the next phase.</p></div></div>
+
+      <section class="view active" id="view-overview">
+        <div class="welcome-row"><div><h2>Good to see you.</h2><p>Manage the content that appears on your public portfolio.</p></div><span class="pill">DRAFT WORKSPACE</span></div>
+        <div class="stats-grid"><article class="stat-card"><span>CONTENT SECTIONS</span><strong>5</strong><small>Profile, skills, projects, contact, appearance</small></article><article class="stat-card"><span>SKILLS</span><strong id="stat-skills">—</strong><small>Editable skill cards</small></article><article class="stat-card"><span>PROJECTS</span><strong id="stat-projects">—</strong><small>Featured portfolio projects</small></article></div>
+        <div class="panel"><div class="panel-head"><div><h3>Quick edit</h3><p>Jump straight into the content you want to update.</p></div></div><div class="quick-grid"><button class="quick-card" data-jump="profile"><b>◉</b><strong>Update your profile</strong><span>Name, title, introduction and photo</span><em>Open editor →</em></button><button class="quick-card" data-jump="projects"><b>▧</b><strong>Manage projects</strong><span>Descriptions, technologies and screenshots</span><em>Open editor →</em></button><button class="quick-card" data-jump="appearance"><b>◐</b><strong>Change appearance</strong><span>Portfolio color palette</span><em>Open editor →</em></button></div></div>
+      </section>
+
+      <section class="view" id="view-profile"><div class="section-intro"><h2>Profile & About</h2><p>Update the information visitors see in your hero and About section.</p></div><div class="panel form-panel"><div class="form-grid"><label>First / display name<input id="profile-nameFirst" type="text"></label><label>Last name<input id="profile-nameLast" type="text"></label><label class="full">Professional title<input id="profile-title" type="text"></label><label class="full">Hero character image path<div class="input-with-preview"><input id="profile-heroCharacterImage" type="text" placeholder="assets/images/hero_character.png"><img id="hero-preview" alt="Hero image preview"></div><small>For now, enter a path to an image already inside your assets folder. Upload support comes with the backend.</small></label><label class="full">About heading<input id="profile-aboutHeading" type="text"></label><label class="full">About paragraphs<textarea id="about-paragraphs" rows="7" placeholder="One paragraph per line"></textarea><small>Put each paragraph on a separate line.</small></label><label class="full">About picture path<input id="profile-aboutImage" type="text"></label></div><div class="form-footer"><span class="save-hint">Changes are draft-only until exported.</span><button class="btn btn-primary" id="profile-apply">Apply changes</button></div></div></section>
+
+      <section class="view" id="view-skills"><div class="section-intro"><h2>Skills</h2><p>Edit the skill cards shown on your portfolio. Each card has a name, description and image path.</p></div><div id="skills-list" class="editor-list"></div><div class="section-actions"><button class="btn btn-secondary" id="add-skill">＋ Add skill</button><button class="btn btn-primary" id="skills-apply">Apply skill changes</button></div></section>
+
+      <section class="view" id="view-projects"><div class="section-intro"><h2>Projects</h2><p>Manage project descriptions, technology tags and gallery image paths.</p></div><div id="projects-list" class="editor-list"></div><div class="section-actions"><button class="btn btn-secondary" id="add-project">＋ Add project</button><button class="btn btn-primary" id="projects-apply">Apply project changes</button></div></section>
+
+      <section class="view" id="view-appearance"><div class="section-intro"><h2>Appearance</h2><p>Set the color values for the portfolio theme. Applying these values updates the draft data; wiring them into the public site's CSS comes next.</p></div><div class="panel form-panel"><div class="theme-grid" id="theme-fields"></div><div class="palette-preview" id="palette-preview"><div class="palette-sample"><span>PORTFOLIO<span class="accent-dot">.</span></span><h3>Creative work.<br>Clearly presented.</h3><p>A preview of your selected color palette.</p><button type="button">Example button</button></div></div><div class="form-footer"><span class="save-hint">Theme preview only — not published.</span><button class="btn btn-primary" id="appearance-apply">Apply appearance</button></div></div></section>
+
+      <footer class="main-footer"><span>Portfolio Admin Studio</span><span>Local prototype · GitHub publishing not connected</span></footer>
+    </main>
+  </div>
+  <div class="toast" id="toast" role="status" aria-live="polite"></div>
+  <script src="auth-config.js"></script>
+  <script src="auth-client.js"></script>
+  <script src="admin.js"></script>
+</body>
+</html>
