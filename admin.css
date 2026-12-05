@@ -806,11 +806,12 @@ label small {
     margin: 0 0 25px
 }
 
+
 .github-button {
     width: 100%;
-    background: #edf4ff;
-    color: #101a2b;
-    border: 0;
+    background: #24292f;
+    color: #ffffff;
+    border: 1px solid #454d56;
     border-radius: 9px;
     padding: 14px;
     font-weight: 700;
@@ -818,9 +819,31 @@ label small {
     align-items: center;
     justify-content: center;
     gap: 10px;
-    opacity: .65;
-    cursor: not-allowed
+    opacity: 1;
+    cursor: pointer;
+    transition: background .2s, border-color .2s, transform .2s;
 }
+
+.github-button:hover:not(:disabled) {
+    background: #32383f;
+    border-color: #75baff;
+    transform: translateY(-2px);
+}
+
+.github-button:active:not(:disabled) {
+    transform: translateY(0);
+}
+
+.github-button:focus-visible {
+    outline: 2px solid #75baff;
+    outline-offset: 3px;
+}
+
+.github-button:disabled {
+    opacity: .5;
+    cursor: not-allowed;
+}
+
 
 .github-button small {
     font-size: 10px;
