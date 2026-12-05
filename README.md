@@ -1,6 +1,5 @@
 **Live website:** 
 [View my portfolio]
-(YOUR_GITHUB_PAGES_URL)
 
 ## About
 This is a third year student's portfolio about themselves. Studying in FEU.
