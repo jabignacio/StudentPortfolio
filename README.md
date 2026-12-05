@@ -1,5 +1,5 @@
 **Live website:** 
-[View my portfolio]
+[CLICK HERE](https://jabignacio.github.io/StudentPortfolio/)
 
 ## About
 This is a third year student's portfolio about themselves. Studying in FEU.
@@ -45,4 +45,3 @@ As this part is a prerequisite, simply put, interest in software and game dev, s
 
 ## Contact
 - [GitHub profile](https://github.com/jabignacio)
-- [Optional professional profile](https://jabignacio.github.io/StudentPortfolio/)
